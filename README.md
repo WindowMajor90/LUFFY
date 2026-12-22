@@ -49,10 +49,12 @@ LUFFY/
 
 ### 🔴 High Priority TODOs
 
+
 - **API Integration**: OpenAI and Gemini API implementations need completion
 - **Reward System**: Parallel processing and validation for reward computation  
 - **FSDP Training**: Model loading and distributed training setup
 - **Data Processing**: Batch dimension operations and tensor reshaping
+
 
 ### 📝 Complete TODO List
 
